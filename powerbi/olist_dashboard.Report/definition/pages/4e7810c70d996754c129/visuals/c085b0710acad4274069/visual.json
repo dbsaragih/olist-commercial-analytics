@@ -27,8 +27,8 @@
                 }
               },
               "queryRef": "_Measures.Return Rate",
-              "nativeQueryRef": "Return rate (2+ days)",
-              "displayName": "Return rate (2+ days)",
+              "nativeQueryRef": "Repeat rate (2+ days)",
+              "displayName": "Repeat rate (2+ days)",
               "format": "0.0%;-0.0%;0.0%"
             }
           ]

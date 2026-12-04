@@ -81,7 +81,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Return rate (any time)'"
+                  "Value": "'Repeat rate (any time)'"
                 }
               }
             }

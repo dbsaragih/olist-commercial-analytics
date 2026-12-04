@@ -138,7 +138,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Return rates did not improve as Olist scaled: about 1.5% in mid-2017 cohorts, 1.25% in 2018'"
+                  "Value": "'Repeat rates did not improve as Olist scaled: about 1.5% in mid-2017 cohorts, 1.25% in 2018'"
                 }
               }
             }

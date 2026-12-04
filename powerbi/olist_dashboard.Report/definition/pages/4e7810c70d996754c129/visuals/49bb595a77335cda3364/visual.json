@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Delivered orders, Jan 2017 – Aug 2018. Region = customer's latest address. Return rate = customers who bought on 2+ different days."
+                    "value": "Delivered orders, Jan 2017 – Aug 2018. Region = customer's latest address. Repeat rate = customers who bought on 2+ different days."
                   }
                 ]
               }
